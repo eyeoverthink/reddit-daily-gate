@@ -1,14 +1,22 @@
 {
-  "name": "@eyeoverthink/reddit-daily-gate",
-  "version": "1.0.0",
+  "name": "ioverthk-daily-gate",
+  "version": "0.0.0",
   "type": "module",
   "description": "Daily Gate: UTC-seeded 5x5 deterministic circuit-defusal daily game built for Reddit Devvit Web Interactive Posts with guaranteed par solvability, shareable Reddit comment grids, and SHA-256 score proofs.",
-  "license": "Apache-2.0",
+  "license": "BSD-3-Clause",
   "main": "./src/daily-engine.js",
   "scripts": {
+    "build:server": "esbuild src/server.js --bundle --platform=node --format=cjs --outfile=dist/server/index.cjs",
     "test": "node --test \"test/*.test.js\""
   },
   "engines": {
     "node": ">=22.0.0"
-  }
+  },
+  "dependencies": {
+    "@devvit/web": "0.15.6"
+  },
+  "devDependencies": {
+    "devvit": "0.15.6"
+  },
+  "private": true
 }
