@@ -6,7 +6,7 @@ A zero-dependency, UTC-seeded **5×5 daily circuit-defusal puzzle** built for **
 - **How to Play:**
   1. Every UTC day (`YYYY-MM-DD`) generates the exact same 5×5 circuit puzzle for all players, guaranteed solvable in **Par (5–7) moves**.
   2. Tap any tile to flip it and its 4 orthogonal neighbors (`ERR` ↔ `OK`).
-  3. Clear all red `ERR` nodes in as few moves as possible, use the **GF(2) Optimal Hint** if stuck, and click **Copy Reddit Share Grid** to post your spoiler-free emoji grid + `SHA-256` run proof in the subreddit comments.
+  3. Clear all red `ERR` nodes in as few moves as possible, use the **GF(2) Hint** (follows a known solution; par is an upper bound, not a proven optimum) if stuck, and click **Copy Reddit Share Grid** to post your spoiler-free emoji grid + `SHA-256` run proof in the subreddit comments.
 
 ## Local Test
 

@@ -57,7 +57,7 @@ Reddit communities thrive on shared daily rituals — everyone gets the *same* p
 
 ## Honest notes (read before you submit)
 
-- **Par is an upper bound.** It is the size of the reference solution the generator used; a shorter solution may exist. Calling it "optimal" would be inaccurate, and the in-game button is currently labelled "Hint (GF(2) Optimal)" — consider renaming it to **"Hint (GF(2))"** before recording the demo.
+- **Par is an upper bound.** It is the size of the reference solution the generator used; a shorter solution may exist. Calling it "optimal" would be inaccurate. *(Resolved: the in-game button was renamed from "Hint (GF(2) Optimal)" to **"Hint (GF(2))"** in `docs/index.html` and `webroot/index.html`, and the README wording was softened to match.)*
 - **The SHA-256 "proof" is computed client-side**, so it is a tamper-evident fingerprint of a run, not anti-cheat. Don't describe it as cheat-proof.
 - **Daily posting is manual / install-triggered today.** The moderator menu creates a post on demand and one is created on app install/upgrade; there is no scheduler creating a new post each day yet. Don't claim "auto-posts daily" unless you add one.
 - `.env` is local-only and is now git-ignored; never paste its contents into Devpost.
